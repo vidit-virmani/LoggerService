@@ -1,0 +1,4 @@
+logger:
+  level: INFO
+  file-path: logs/app.log
+  max-file-size-bytes: 500000
